@@ -1,49 +1,34 @@
 # Workforce & Payroll Data Platform
 
-A local data engineering application that processes monthly workforce records and compares attendance, wages, payslips, bonuses and deductions. It flags discrepancies for review and publishes downloadable reports.
+A data engineering project for processing monthly attendance, payroll and employee records. The application compares different registers, identifies discrepancies and generates reports.
 
-## Features
+## What it does
 
-- PDF, Excel and CSV ingestion with extraction previews and validation.
-- Incremental monthly processing, duplicate detection and versioned corrections.
-- SQL reconciliation, missing-record checks and grouped review items.
-- Attendance, payroll and client operations dashboards.
+- Reads PDF, Excel and CSV files.
+- Processes new monthly data without duplicating existing records.
+- Handles corrections to previous payroll records.
+- Compares attendance, wages, bonuses and payslips.
+- Displays results through a Streamlit dashboard.
 
-## Architecture
+## Tech Stack
 
-```text
-Monthly files → Python → PostgreSQL → dbt → Streamlit
-                   └── Parquet archive
-             Airflow orchestrates processing
-```
+Python, PostgreSQL, SQL, dbt, Airflow, Streamlit, Docker and Parquet.
 
-Python handles extraction and validation. PostgreSQL stores records, dbt builds reporting models, and Airflow coordinates approved batches. Docker Compose runs the services locally.
+## Running the project
 
-## Run locally
-
-Install Docker Desktop (Linux containers). From the project directory in PowerShell:
+Start Docker Desktop and run:
 
 ```powershell
 Copy-Item .env.example .env
 docker compose -p workforce-demo up --build -d
 ```
 
-Open http://localhost:8505. If the port is busy, change `APP_PORT` in `.env` and recreate the services with `docker compose -p workforce-demo up -d`.
+Open http://localhost:8505.
 
-In **Monthly upload**, choose `2022-06` and `SIM-SITE-01`, then upload the CSV files from `demo/monthly/2022-06/SIM-SITE-01/`. Preview and approve the batch. Open Overview when the status is `published`.
+Sample monthly files are available in the `demo` folder.
 
-Try July for incremental ingestion, re-upload July to test duplicate handling, or upload `demo/scenarios/corrected_june_wages.csv` as document type `wages` for June to test reconciliation. PDF and Excel alternatives are in `demo/formats/`. Submit only one copy of each register.
+## Data
 
-Stop services without deleting data:
+The repository contains synthetic workforce and payroll records for demonstration and testing. No confidential company data is included.
 
-```powershell
-docker compose -p workforce-demo stop
-```
-
-## Data and limitations
-
-All bundled records are synthetic, covering nine months across two fictional sites. They are provided for demonstration and testing only. No real employee, client or payroll records are included.
-
-The application supports specific text-based document layouts, not arbitrary or scanned PDFs. Reconciliation flags are review items, not proof of incorrect payments. This is a local prototype, not a production payroll system. Shared deployment requires authentication, access controls and backups.
-
-See [document formats](docs/formats.md), [monthly workflow](docs/accounts_guide.md), [setup and tests](docs/windows_setup.md) and [data assumptions](docs/provenance_privacy.md).
+The application runs locally and supports predefined document formats.
