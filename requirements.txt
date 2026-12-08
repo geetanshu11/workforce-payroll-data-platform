@@ -1,0 +1,11 @@
+pandas==2.2.3
+openpyxl==3.1.5
+pdfplumber==0.11.5
+reportlab==4.4.3
+pyarrow==19.0.1
+psycopg[binary]==3.2.6
+streamlit==1.45.1
+pytest==8.3.5
+dbt-core==1.9.4
+dbt-postgres==1.9.0
+PyYAML==6.0.2

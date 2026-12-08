@@ -1,0 +1,2 @@
+Provenance,Month,Site ID,invoice_id,client,invoice_amount,paid_amount,staffing_target,billed_headcount
+SYNTHETIC,2023-02,SIM-SITE-01,SIM-2023-02-1,SIM-CLIENT-01,234000.00,234000.00,10,9

@@ -1,0 +1,1 @@
+select * from {{ ref('fact_daily_attendance') }} where snapshot_id='{{ var('snapshot_id') }}'::uuid and (work_date is null or to_char(work_date,'YYYY-MM')<>period or attendance_status not in ('P','A','L','WO','NA','P/2',''))

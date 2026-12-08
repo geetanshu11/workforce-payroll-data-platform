@@ -1,0 +1,4 @@
+Provenance,Month,Site ID,employee_code,name,designation,joined,leave_type,from_date,to_date,days
+SYNTHETIC,2022-08,SIM-SITE-01,SIM003,Worker 003,Housekeeper,2022-06-01,EL,2022-08-14,2022-08-14,1
+SYNTHETIC,2022-08,SIM-SITE-01,SIM009,Worker 009,Housekeeper,2022-06-01,EL,2022-08-14,2022-08-14,1
+SYNTHETIC,2022-08,SIM-SITE-01,SIM015,Worker 015,Housekeeper,2022-06-01,EL,2022-08-14,2022-08-14,1

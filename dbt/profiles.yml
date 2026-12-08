@@ -1,0 +1,13 @@
+workforce:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: "{{ env_var('PGHOST', 'postgres') }}"
+      port: "{{ env_var('PGPORT', '5432') | int }}"
+      user: "{{ env_var('PGUSER', 'workforce') }}"
+      password: "{{ env_var('PGPASSWORD', 'localdemo') }}"
+      dbname: "{{ env_var('PGDATABASE', 'workforce_demo') }}"
+      schema: mart
+      threads: 1
+      connect_timeout: 10

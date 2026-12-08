@@ -1,0 +1,1 @@
+select r.* from {{ ref('stg_records') }} r join ops.ingestion_files f on f.id=r.file_id where r.snapshot_id='{{ var('snapshot_id') }}'::uuid and exists(select 1 from ops.environment where (mode='demo' and f.payload->>'provenance'<>'SYNTHETIC') or (mode='internal' and f.payload->>'provenance'='SYNTHETIC'))

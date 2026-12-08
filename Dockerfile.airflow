@@ -1,0 +1,8 @@
+FROM apache/airflow:2.11.0-python3.12
+USER root
+RUN mkdir -p /app /data && chown -R airflow:root /app /data
+USER airflow
+COPY --chown=airflow:root requirements.lock /app/requirements.lock
+RUN python -m venv /opt/airflow/pipeline-venv && /opt/airflow/pipeline-venv/bin/pip install -r /app/requirements.lock
+COPY --chown=airflow:root . /app
+ENV PYTHONPATH=/app

@@ -1,0 +1,10 @@
+Provenance,Month,Site ID,employee_code,name,designation,joined,left,remarks
+SYNTHETIC,2022-07,SIM-SITE-02,SIM002,Worker 002,Electrician,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM004,Worker 004,Supervisor,2022-06-01,2022-11-18,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM006,Worker 006,Housekeeper,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM008,Worker 008,Electrician,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM010,Worker 010,Supervisor,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM012,Worker 012,Housekeeper,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM014,Worker 014,Electrician,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM016,Worker 016,Supervisor,2022-06-01,,Synthetic employee
+SYNTHETIC,2022-07,SIM-SITE-02,SIM018,Worker 018,Housekeeper,2022-06-01,,Synthetic employee
