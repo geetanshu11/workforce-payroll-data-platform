@@ -10,7 +10,15 @@ A data engineering project for processing monthly attendance, payroll and employ
 - Compares attendance, wages, bonuses and payslips.
 - Displays results through a Streamlit dashboard.
 
-## Tech Stack
+## Results
+
+The synthetic dataset includes 5,218 daily attendance records and 172 payroll records across nine months and two fictional sites.
+
+- Tested monthly uploads in PDF, Excel and CSV.
+- Repeated uploads were skipped without duplicating records.
+- A sample ₹50 payroll correction was detected across the wage register, bonus register and payslip checks.
+
+## Tech stack
 
 Python, PostgreSQL, SQL, dbt, Airflow, Streamlit, Docker and Parquet.
 
